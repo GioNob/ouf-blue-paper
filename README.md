@@ -51,6 +51,14 @@ Spiega i principi e il perché delle scelte. Il codice sta negli altri repositor
 - [Struttura consolidata](Blue_Paper_Consolidated_Structure.docx)
 - [Registro di controllo della revisione finale](Blue_Paper_Final_Review_Control_Register.docx)
 
+## Dalla teoria ai progetti
+
+I progetti esecutivi tecnologici, uno per modulo, stanno nel repository dell'installatore:
+
+- [progetti esecutivi dei moduli](https://github.com/GioNob/ouf-deploy/tree/main/docs/baseline/v1.7/package/docs/l1);
+- [documenti d'insieme: allineamento, terminologia, integrazione](https://github.com/GioNob/ouf-deploy/tree/main/docs/baseline/v1.7/package/docs/l0);
+- [pacchetto completo e come leggerlo](https://github.com/GioNob/ouf-deploy/tree/main/docs/baseline/v1.7).
+
 ## Licenza
 
 Il testo è distribuito con licenza [Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.it).
