@@ -50,3 +50,12 @@ Spiega i principi e il perché delle scelte. Il codice sta negli altri repositor
 
 - [Struttura consolidata](Blue_Paper_Consolidated_Structure.docx)
 - [Registro di controllo della revisione finale](Blue_Paper_Final_Review_Control_Register.docx)
+
+## Licenza
+
+Il testo è distribuito con licenza [Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.it).
+Puoi copiarlo, tradurlo e adattarlo, anche a scopo commerciale, citando l'autore e segnalando le modifiche. Testo integrale in [LICENSE](LICENSE).
+
+Citazione: Giovanni Enrico Nobili, *Open Urban Framework: Blue Paper*, luglio 2026, CC BY 4.0, https://github.com/GioNob/ouf-blue-paper
+
+La licenza riguarda questo repository. Il codice di ouf, negli altri repository, è distribuito con licenza Apache 2.0.
